@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "FracMotif: ordinal motifs counted with a fractional memory"
+type: software
+authors:
+  - family-names: Tuncer
+    given-names: Turker
+    affiliation: "Firat University"
+  - family-names: Baygin
+    given-names: Mehmet
+    affiliation: "Erzurum Technical University"
+  - family-names: Dogan
+    given-names: Sengul
+    affiliation: "Firat University"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/mhmtbygn/FracMotif"

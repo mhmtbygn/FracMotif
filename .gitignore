@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.so
+results/
+archived/
+figures*/
+!figures/
+manuscript_source/
+*.docx
+*.png
+*.pdf
+*.pkl
+*.npy
